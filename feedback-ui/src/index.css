@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Smooth scroll for that Gen-Z feel */
+html {
+  scroll-behavior: smooth;
+  background-color: #020617;
+}
